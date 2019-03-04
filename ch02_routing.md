@@ -1,0 +1,54 @@
+TeensyPHP provides a very lightweight and simple router to manage the endpoints of your application. You can specify the endpoints using the '''route''' function, which accepts two predicates and a callback function.  
+```php
+route(bool $method, bool $path, callable $action)
+```
+
+TeensyPHP provides the method predicate to assist you in filtering the HTTP method
+from the client request.
+
+```php
+method(string $method)
+```
+
+You can choose to use the pre-defined constants:
+```php
+method(GET);
+method(POST);
+method(PUT);
+method(PATCH);
+method(DELETE);
+method(HEAD);
+method(CONNECT);
+method(OPTIONS);
+method(TRACE);
+```
+
+TeensyPHP provides the url_path predicate for simple urls:
+
+```php
+url_path("/contact-us")
+```
+
+and url_path_params for urls with parameters:
+
+```php
+url_path_params('/producs/from/:from_date/to/:to_date/')
+```
+
+the parameters follow the /:param_name pattern, which you can access via the
+'''$_GET''' super global.
+
+```php
+$from_date = $_GET['from_date'];
+$to_date = $_GET['to_date'];
+```
+
+TeensyPHP has the concept of callable actions to handle the endpoints of your application:
+
+```php
+// index.php
+require_once __DIR__ . '/vendor/autoloader.php';
+route(method(GET), url_path('/contact-us'), function() {
+    // do something
+});
+```
