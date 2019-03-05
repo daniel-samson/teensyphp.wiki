@@ -8,7 +8,6 @@ middleware(callable ...$method)
 example:
 
 ```php
-```php
 // index.php
 route(method(GET), url_path("/"), middleware(sso(), function() {
     render(200, json_out(["hello" => "world"]));
@@ -16,5 +15,4 @@ route(method(GET), url_path("/"), middleware(sso(), function() {
 
 // route not found
 render(404, json_out([]));
-```
 ```
