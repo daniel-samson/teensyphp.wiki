@@ -1,0 +1,49 @@
+Teensy PHP offers some basic functions to control your application.
+
+You may wish to control your application based on a header such as Accept:
+```php
+$header = request_header(string $url)
+```
+
+You may wish to accept json as the content type
+
+```php
+$body = json_in()
+```
+
+You will like need a means to send a response:
+```php
+render(int $http_code, string $content): void
+```
+
+
+You will need to control the content type:
+```php
+content(string $type, string $content): string
+```
+
+You may wish to respond with json:
+```php
+json_out(array $array): string
+```
+
+You may wish to redirect the client to an other url:
+
+```php
+redirect(string $url)
+```
+
+### Example
+```php
+// index.php
+route(method(GET), url_path("/"), function() {
+    render(200, json_out(["hello" => "world"]));
+});
+
+route(method(GET), url_path("/contact-us"), funciton() {
+    render(200, content(PLAIN_CONTENT, file_get_contents("contact-us.php")));
+});
+
+// route not found
+render(404, json_out([]));
+```
