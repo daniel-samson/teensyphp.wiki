@@ -11,13 +11,13 @@ You may wish to accept json as the content type
 $body = json_in()
 ```
 
-You will like need a means to send a response:
+You will likely need a means to send a response:
 ```php
 render(int $http_code, string $content): void
 ```
 
 
-You will need to control the content type:
+You may need to control the content type:
 ```php
 content(string $type, string $content): string
 ```
@@ -46,4 +46,16 @@ route(method(GET), url_path("/contact-us"), funciton() {
 
 // route not found
 render(404, json_out([]));
+```
+
+TeensyPHP also provides the following pre defined constants for the content type:
+
+```php
+content(ATOM_CONTENT, $content);
+content(CSS_CONTENT, $content);
+content(JAVASCRIPT_CONTENT, $content);
+content(JSON_CONTENT, $content);
+content(PDF_CONTENT, $content);
+content(TEXT_CONTENT, $content);
+content(XML_CONTENT, $content);
 ```
