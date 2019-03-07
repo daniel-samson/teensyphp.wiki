@@ -27,6 +27,11 @@ You may wish to respond with json:
 json_out(array $array): string
 ```
 
+You may wish to respond with html:
+```php
+html_out(string $content): string
+```
+
 You may wish to redirect the client to an other url:
 
 ```php
@@ -41,7 +46,7 @@ route(method(GET), url_path("/"), function() {
 });
 
 route(method(GET), url_path("/contact-us"), funciton() {
-    render(200, content(PLAIN_CONTENT, file_get_contents("contact-us.php")));
+    render(200, content(HTML_CONTENT, file_get_contents("contact-us.php")));
 });
 
 // route not found
@@ -57,5 +62,6 @@ content(JAVASCRIPT_CONTENT, $content);
 content(JSON_CONTENT, $content);
 content(PDF_CONTENT, $content);
 content(TEXT_CONTENT, $content);
+content(HTML_CONTENT, $content);
 content(XML_CONTENT, $content);
 ```
