@@ -16,7 +16,7 @@ Router
 ```php
 // index.php
 route(method(GET), url_path("/"), function() {
-    render(200,content(PLAIN_CONTENT, template('homepage.php', ['username' => $_SESSION['username']));
+    render(200, html_out(template('homepage.php', ['username' => $_SESSION['username']));
 });
 
 // route not found
