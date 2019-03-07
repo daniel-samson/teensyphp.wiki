@@ -1,5 +1,4 @@
-Teensyphp also provides a very lightweight templating which uses the existing
-php syntax.
+Teensyphp also provides the template method to allow to use php files as templates, components, or mix-ins.
 
 ```php
 template(string $path, array $variables)
