@@ -17,15 +17,15 @@ try {
     });
 
     // route not found
-    render(404, json_out(['hello' => 'world']));
+    render(404, json_out(['error' => 'not found']));
 } catch (Exception $e) {
     error_log($e->getMessage());
     error_log($e->getTraceAsString());
-    render(500, html_out(['hello' => 'world']));
+    render(500, json_out(['error' => 'internal server error']));
 } catch (Error $e) {
     error_log($e->getMessage());
     error_log($e->getTraceAsString());
-    render(500, html_out(template(__DIR__ . '/templates/error-50x.php', [])));
+    render(500, json_out(['error' => 'internal server error'])));
 }
 ```
 
