@@ -46,7 +46,7 @@ route(method(GET), url_path("/"), function() {
 });
 
 route(method(GET), url_path("/contact-us"), function() {
-    render(200, content(HTML_CONTENT, file_get_contents("contact-us.php")));
+    render(200, content(HTML_CONTENT, template(__DIR__."/template/contact-us.php")));
 });
 
 // route not found
