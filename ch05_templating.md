@@ -36,7 +36,7 @@ Now we can create a component for the head of all pages, so that do not need to 
 <html>
 <head>
 <title>My site - <?= $title ?></title>
-<?= template('components/css.php', [] ?>
+<?= template(__DIR__.'/components/css.php', [] ?>
 </head>
 <body>
 ```
@@ -50,15 +50,16 @@ Just to keep things sane, lets also add a footer as well:
 Now we can create our main templates with less mark up and we can ensure that we only need to edit the head tag once:
 ```php
 // homepage.php
-<?= template(__DIR__.'components/page_header.php', ['title' => 'Welcome Home']) ?>
+<?= template(__DIR__.'/components/page_header.php', ['title' => 'Welcome Home']) ?>
 <h1>Hello World</h1>
-<?= template(__DIR__.'components/page_footer.php', []) ?>
+<?= template(__DIR__.'/components/page_footer.php', []) ?>
 ```
 ### Templating other file types
 The template function is not just limited to html. The file type is controlled by the content function (see [controlling actions](ch03_controlling_actions) for details)
 
 Lets create a template for json errors
 ```php
+<?php // components/json_error.php ?>
 {
   "errors": {
     "code": "$code",
@@ -72,5 +73,5 @@ Now we render them when an exception is thrown:
 try {
     // something
 } catch (Exception $e) {
-    render(500, content(JSON_CONTENT, template('errors/json_error.php', ['code' => $e->getCode(), 'message' => $e->getMessage()]));
+    render(500, content(JSON_CONTENT, template(__DIR__.'/components/json_error.php', ['code' => $e->getCode(), 'message' => $e->getMessage()]));
 }
