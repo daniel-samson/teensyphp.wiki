@@ -2,7 +2,7 @@ Teensy PHP offers some basic functions to control your application.
 
 You may wish to control your application based on a header such as Accept:
 ```php
-$header = request_header(string $url)
+$header = request_header(string $header)
 ```
 
 You may wish to accept json as the content type
