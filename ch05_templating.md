@@ -62,8 +62,8 @@ Lets create a template for json errors
 <?php // components/json_error.php ?>
 {
   "errors": {
-    "code": "$code",
-    "title": "$message"
+    "code": "<?= $code ?>",
+    "title": "<?= $message ?>"
   }
 }
 ```
