@@ -32,7 +32,7 @@ url_path("/contact-us")
 and url_path_params for urls with parameters:
 
 ```php
-url_path_params('/producs/from/:from_date/to/:to_date/')
+url_path_params('/products/from/:from_date/to/:to_date/')
 ```
 
 the parameters follow the /:param_name pattern, which you can access via the
