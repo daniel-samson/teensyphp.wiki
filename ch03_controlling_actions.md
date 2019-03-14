@@ -45,7 +45,7 @@ route(method(GET), url_path("/"), function() {
 });
 
 route(method(GET), url_path("/contact-us"), function() {
-    render(200, html_out(template(__DIR__."/template/contact-us.php")));
+    render(200, html_out(template(__DIR__."/template/contact-us.php", [])));
 });
 
 route(method(GET), url_path("/site.css"), function() {
