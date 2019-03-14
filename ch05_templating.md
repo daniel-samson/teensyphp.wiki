@@ -54,6 +54,13 @@ Now we can create our main templates with less mark up and we can ensure that we
 <h1>Hello World</h1>
 <?= template(__DIR__.'/components/page_footer.php', []) ?>
 ```
+
+We can use the _template_  function in the router:
+```php
+route(method(GET), url_path("/"), function() {
+    render(200, html_out(template('homepage.php', []));
+});
+```
 ### Templating other file types
 The template function is not just limited to html. The file type is controlled by the content function (see [controlling actions](ch03_controlling_actions) for details)
 
@@ -75,10 +82,4 @@ try {
 } catch (Exception $e) {
     render(500, content(JSON_CONTENT, template(__DIR__.'/components/json_error.php', ['code' => $e->getCode(), 'message' => $e->getMessage()]));
 }
-
-We can use the _template_  function in the router:
-```php
-route(method(GET), url_path("/"), function() {
-    render(200, html_out(template('homepage.php', []));
-});
 ```
