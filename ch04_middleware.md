@@ -11,7 +11,7 @@ Let's say you want to create an API that requires Authorization header. We first
 // authorization.php
 function authorization(): callable {
     return function() {
-        if(empty(request_header('authorization')) {
+        if(empty(request_header('Authorization')) {
             render(403, json_out([]));
             exit(); // prevent the pipeline from continuing
         }
