@@ -75,3 +75,10 @@ try {
 } catch (Exception $e) {
     render(500, content(JSON_CONTENT, template(__DIR__.'/components/json_error.php', ['code' => $e->getCode(), 'message' => $e->getMessage()]));
 }
+
+We can use the _template_  function in the router:
+```php
+route(method(GET), url_path("/"), function() {
+    render(200, html_out(template('homepage.php', []));
+});
+```
