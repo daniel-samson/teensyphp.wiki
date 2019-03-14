@@ -1,44 +1,43 @@
 Teensy PHP offers some basic functions to control your application.
 
-You may wish to control your application based on a header such as Accept:
+You may need to control your application based on a header such as the _Accept_ header:
 ```php
 $header = request_header(string $header)
 ```
 
-You may wish to accept json as the content type
+When creating a API you may wish to get JSON posted in the body of the request:
 
 ```php
 $body = json_in()
 ```
 
-You will likely need a means to send a response:
+To send a response to the client you can render an output:
 ```php
 render(int $http_code, string $content): void
 ```
 
 
-You may need to control the content type:
+To control the content type of the content:
 ```php
 content(string $type, string $content): string
 ```
 
-You may wish to respond with json:
+When creating an API you may need to output JSON content:
 ```php
 json_out(array $array): string
 ```
-
-You may wish to respond with html:
+To respond with html content:
 ```php
 html_out(string $content): string
 ```
 
-You may wish to redirect the client to an other url:
+To redirect the client to an other url:
 
 ```php
 redirect(string $url)
 ```
 
-### Example
+### Router Example
 ```php
 // index.php
 route(method(GET), url_path("/"), function() {
@@ -46,7 +45,11 @@ route(method(GET), url_path("/"), function() {
 });
 
 route(method(GET), url_path("/contact-us"), function() {
-    render(200, content(HTML_CONTENT, template(__DIR__."/template/contact-us.php")));
+    render(200, html_out(template(__DIR__."/template/contact-us.php")));
+});
+
+route(method(GET), url_path("/site.css"), function() {
+    render(200, content(CSS_CONTENT, file_get_contents(__DIR__.'/assets/site.css')));
 });
 
 // route not found
