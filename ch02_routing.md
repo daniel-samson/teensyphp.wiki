@@ -1,4 +1,4 @@
-TeensyPHP provides a very lightweight and simple router to manage the endpoints of your application. You can specify the endpoints using the '''route''' function, which accepts two predicates and a callback function.  
+TeensyPHP provides a very lightweight and simple router to manage the endpoints of your application. You can specify the endpoints using the _route_ function, which accepts two predicates and a callback function.  
 ```php
 route(bool $method, bool $path, callable $action)
 ```
@@ -23,13 +23,13 @@ method(OPTIONS);
 method(TRACE);
 ```
 
-TeensyPHP provides the url_path predicate for simple urls:
+TeensyPHP provides the _url_path_ predicate for simple urls:
 
 ```php
 url_path("/contact-us")
 ```
 
-and url_path_params for urls with parameters:
+and _url_path_params_ for urls with parameters:
 
 ```php
 url_path_params('/products/from/:from_date/to/:to_date/')
