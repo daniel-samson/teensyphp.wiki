@@ -11,11 +11,7 @@ The minimalists web framework
 
 ## Example
 ```php
-// index.php
 route(method(GET), url_path("/"), function() {
     render(200, json_out(["hello" => "world"]));
 });
-
-// route not found
-render(404, json_out([]));
 ```
