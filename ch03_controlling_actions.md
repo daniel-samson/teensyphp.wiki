@@ -26,7 +26,7 @@ When creating an API you may need to output JSON content:
 ```php
 json_out(array $array): string
 ```
-To respond with html content:
+To respond with HTML content:
 ```php
 html_out(string $content): string
 ```
