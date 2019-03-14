@@ -8,7 +8,7 @@ template(string $path, array $variables)
 Template
 ```php
 //homepage.php
-<h1>Welcome Home <?php echo $username ?></h1>
+<h1>Welcome Home <?= $username ?></h1>
 ```
 
 Router
