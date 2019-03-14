@@ -54,4 +54,23 @@ Now we can create our main templates with less mark up and we can ensure that we
 <h1>Hello World</h1>
 <?= template(__DIR__.'components/page_footer.php', []) ?>
 ```
+### Templating other file types
+The template function is not just limited to html. The file type is controlled by the content function (see [controlling actions](ch03_controlling_actions) for details)
 
+Lets create a template for json errors
+```php
+{
+  "errors": {
+    "code": "$code",
+    "title": "$message"
+  }
+}
+```
+
+Now we render them when an exception is thrown:
+```php
+try {
+    // something
+} catch (Exception $e) {
+    render(500, content(JSON_CONTENT, template('errors/json_error.php', ['code' => $e->getCode(), 'message' => $e->getMessage()]));
+}
