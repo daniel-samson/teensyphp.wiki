@@ -23,13 +23,13 @@ render(404, json_out([]));
 ### Components / Mixins
 Sometimes it might make sense to make some smaller templates so that you can reuse them in multiple templates. We can simply reuse the _template_ function to achieve this.
 
-Let's create a component to keep all the css imports
+Let's create a component to keep all the css imports:
 ```php
 // components/css.php
 <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
 ```
 
-Now we can create a template for the head of all pages, so that only need to edit the head in each template:
+Now we can create a component for the head of all pages, so that do not need to edit the head in each page template:
 ```php
 // components/page_header.php
 <!DOCTYPE html>
