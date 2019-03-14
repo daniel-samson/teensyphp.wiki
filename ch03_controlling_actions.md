@@ -45,7 +45,7 @@ route(method(GET), url_path("/"), function() {
     render(200, json_out(["hello" => "world"]));
 });
 
-route(method(GET), url_path("/contact-us"), funciton() {
+route(method(GET), url_path("/contact-us"), function() {
     render(200, content(HTML_CONTENT, file_get_contents("contact-us.php")));
 });
 
