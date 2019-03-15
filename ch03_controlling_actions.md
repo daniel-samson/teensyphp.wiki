@@ -10,7 +10,7 @@ To send a response to the client you can render an output:
 render(int $http_code, string $content): void
 ```
 
-To control the content type of the content:
+To control the content type header:
 ```php
 content(string $type, string $content): string
 ```
