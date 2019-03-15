@@ -38,6 +38,18 @@ To output JSON content:
 json_out(array $array): string
 ```
 
+TeensyPHP also provides the following pre-defined constants for the content type:
+
+```php
+content(ATOM_CONTENT, $content);
+content(CSS_CONTENT, $content);
+content(JAVASCRIPT_CONTENT, $content);
+content(JSON_CONTENT, $content);
+content(PDF_CONTENT, $content);
+content(TEXT_CONTENT, $content);
+content(HTML_CONTENT, $content);
+content(XML_CONTENT, $content);
+```
 
 ### Router Example
 ```php
@@ -56,17 +68,4 @@ route(method(GET), url_path("/site.css"), function() {
 
 // route not found
 render(404, json_out([]));
-```
-
-TeensyPHP also provides the following pre defined constants for the content type:
-
-```php
-content(ATOM_CONTENT, $content);
-content(CSS_CONTENT, $content);
-content(JAVASCRIPT_CONTENT, $content);
-content(JSON_CONTENT, $content);
-content(PDF_CONTENT, $content);
-content(TEXT_CONTENT, $content);
-content(HTML_CONTENT, $content);
-content(XML_CONTENT, $content);
 ```
