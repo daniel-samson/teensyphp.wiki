@@ -38,6 +38,7 @@ To output JSON content:
 json_out(array $array): string
 ```
 
+### Content Types
 TeensyPHP also provides the following pre-defined constants for the content type:
 
 ```php
