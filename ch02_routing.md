@@ -3,7 +3,7 @@ TeensyPHP provides a very lightweight and simple router to manage the endpoints 
 route(bool $method, bool $path, callable $action)
 ```
 
-TeensyPHP provides the method predicate to assist you in filtering the HTTP method
+TeensyPHP provides the _method_ predicate to assist you in filtering the HTTP method
 from the client request.
 
 ```php
