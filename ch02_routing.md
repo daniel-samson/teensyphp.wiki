@@ -36,7 +36,7 @@ url_path_params('/products/from/:from_date/to/:to_date')
 ```
 
 the parameters follow the **/:param_name** pattern, which you can access via the
-_$_GET_ super global.
+**$_GET** super global.
 
 ```php
 $from_date = $_GET['from_date'];
