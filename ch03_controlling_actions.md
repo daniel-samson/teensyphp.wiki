@@ -1,14 +1,8 @@
-Teensy PHP offers some basic functions to control your application.
+Teensy PHP offers some basic functions to control the way your application operates.
 
 You may need to control your application based on a header such as the _Accept_ header:
 ```php
 $header = request_header(string $header)
-```
-
-When creating a API you may wish to get JSON posted in the body of the request:
-
-```php
-$body = json_in()
 ```
 
 To send a response to the client you can render an output:
@@ -16,16 +10,11 @@ To send a response to the client you can render an output:
 render(int $http_code, string $content): void
 ```
 
-
 To control the content type of the content:
 ```php
 content(string $type, string $content): string
 ```
 
-When creating an API you may need to output JSON content:
-```php
-json_out(array $array): string
-```
 To respond with HTML content:
 ```php
 html_out(string $content): string
@@ -36,6 +25,19 @@ To redirect the client to an other url:
 ```php
 redirect(string $url)
 ```
+
+### JSON API
+When creating a API, you will need to get JSON posted in the body of the request:
+
+```php
+$body = json_in()
+```
+
+To output JSON content:
+```php
+json_out(array $array): string
+```
+
 
 ### Router Example
 ```php
