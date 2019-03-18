@@ -1,4 +1,4 @@
-You may need create a process or pipeline to control your application. TeensyPHP provides the '''middleware' method, to execute callables in order:
+You may need inject features that control your application. TeensyPHP provides the '''middleware' method, to execute callables in order:
 
 ```php
 middleware(callable ...$method)
