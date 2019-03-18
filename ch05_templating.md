@@ -36,7 +36,7 @@ Now we can create a component for the head element of all pages, so that do not 
 <html>
 <head>
 <title>My site - <?= $title ?></title>
-<?= template(__DIR__.'/components/css.php', [] ?>
+<?= template(__DIR__.'/css.php', [] ?>
 </head>
 <body>
 ```
