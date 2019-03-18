@@ -29,7 +29,7 @@ Let's create a component to keep all the css imports:
 <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
 ```
 
-Now we can create a component for the head of all pages, so that do not need to edit the head in each page template:
+Now we can create a component for the head element of all pages, so that do not need to edit the head in each page:
 ```php
 // components/page_header.php
 <!DOCTYPE html>
