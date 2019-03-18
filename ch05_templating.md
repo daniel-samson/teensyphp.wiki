@@ -21,7 +21,7 @@ route(method(GET), url_path("/"), function() {
 render(404, json_out([]));
 ```
 ### Components / Mixins
-Sometimes it might make sense to make some smaller templates so that you can reuse them in multiple templates. We can simply reuse the _template_ function to achieve this.
+Sometimes it might make sense to make some smaller templates so that you can reuse them in other templates. We can simply reuse the _template_ function to achieve this.
 
 Let's create a component to keep all the css imports:
 ```php
