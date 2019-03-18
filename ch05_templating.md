@@ -47,7 +47,7 @@ Just to keep things sane, lets also add a footer as well:
 </body>
 </html>
 ```
-Now we can create our main templates with less mark up and we can ensure that we only need to edit the head tag once:
+Now we can create our main templates with less mark up and we can ensure that we only need to edit the head element once:
 ```php
 // homepage.php
 <?= template(__DIR__.'/components/page_header.php', ['title' => 'Welcome Home']) ?>
