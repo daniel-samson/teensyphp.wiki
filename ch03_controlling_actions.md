@@ -59,6 +59,12 @@ route(method(GET), url_path("/"), function() {
     render(200, json_out(["hello" => "world"]));
 });
 
+route(method(POST), url_path("/"), function() {
+    $body = json_in();
+    // do something with body ...
+    render(200, json_out(["hello" => "world"]));
+});
+
 route(method(GET), url_path("/contact-us"), function() {
     render(200, html_out(template(__DIR__."/template/contact-us.php", [])));
 });
