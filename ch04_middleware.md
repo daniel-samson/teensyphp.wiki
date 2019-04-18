@@ -21,7 +21,7 @@ function authorization(): callable {
 ```
 Now we reuse the authorisation check for our routes with the middleware function
 ```php
-route(method(GET), url_path("/"), middleware(authorization(), function() {
+route(method(GET), url_path("/"), middleware(authorization, function() {
     render(200, json_out(["hello" => "world"]));
 }));
 ```
