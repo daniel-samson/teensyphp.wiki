@@ -30,7 +30,7 @@ redirect(string $url)
 When creating a API, you will need to get JSON posted in the body of the request:
 
 ```php
-$body = json_in()
+$body = json_in() : array
 ```
 
 To output JSON content:
