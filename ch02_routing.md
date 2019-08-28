@@ -40,7 +40,7 @@ the parameters follow the **/:param_name** pattern, which you can access via the
 
 ```php
 $from_date = $_GET[':from_date'];
-$to_date = $_GET['to_date'];
+$to_date = $_GET[':to_date'];
 ```
 
 TeensyPHP has the concept of callable actions to handle the endpoints of your application:
