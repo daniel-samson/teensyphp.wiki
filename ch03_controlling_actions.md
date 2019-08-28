@@ -27,7 +27,7 @@ redirect(string $url)
 ```
 
 ### JSON API
-When creating a API, you will need to get JSON posted in the body of the request:
+When creating an API, you will need to get JSON posted in the body of the request:
 
 ```php
 $body = json_in() : array
