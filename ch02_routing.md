@@ -39,7 +39,7 @@ the parameters follow the **/:param_name** pattern, which you can access via the
 **$_GET** super global.
 
 ```php
-$from_date = $_GET['from_date'];
+$from_date = $_GET[':from_date'];
 $to_date = $_GET['to_date'];
 ```
 
