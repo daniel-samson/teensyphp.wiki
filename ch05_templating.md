@@ -16,9 +16,6 @@ template(string $path, array $variables)
 route(method(GET), url_path("/"), function() {
     render(200, html_out(template('homepage.php', ['username' => $_SESSION['username']));
 });
-
-// route not found
-render(404, json_out([]));
 ```
 ### Components / Mixins
 Sometimes it might make sense to make some smaller templates so that you can reuse them in other templates. We can simply reuse the _template_ function to achieve this.
