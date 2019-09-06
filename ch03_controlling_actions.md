@@ -9,16 +9,6 @@ To filter based on the _Accept_ header:
 ```php
 accept(string $content_type): bool
 ```
-Filter by content type example:
-```php
-if (accept(JSON_CONTENT)) {
-    // handle json api client
-}
-
-if (accept(HTML_CONTENT)) {
-    // handle html client
-}
-```
 
 To send a response to the client you can render an output:
 ```php
@@ -71,7 +61,15 @@ content(XML_CONTENT, $content);
 ```php
 // index.php
 route(method(GET), url_path("/"), function() {
-    render(200, json_out(["hello" => "world"]));
+    if (accept(JSON_CONTENT)) {
+        // handle json api client
+        render(200, json_out(["hello" => "world"]));
+    }
+    
+    if (accept(HTML_CONTENT)) {
+        // handle html client
+        render(200, html_out(template(__DIR__."/template/home.php", [])));
+    }
 });
 
 route(method(POST), url_path("/"), function() {
