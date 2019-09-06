@@ -70,6 +70,8 @@ route(method(GET), url_path("/"), function() {
         // handle html client
         render(200, html_out(template(__DIR__."/template/home.php", [])));
     }
+
+    render(406, json_out([]));
 });
 
 route(method(POST), url_path("/"), function() {
