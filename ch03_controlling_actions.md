@@ -70,18 +70,17 @@ route(method(GET), url_path("/"), function() {
         // handle html client
         render(200, html_out(template(__DIR__."/template/home.php", [])));
     }
-
     render(406, json_out([]));
 });
 
-route(method(POST), url_path("/"), function() {
-    $body = json_in();
-    // do something with body ...
-    render(200, json_out(["hello" => "world"]));
-});
+route(method(POST), url_path("/echo"), function() {
+    if (accept(JSON_CONTENT)) {
+        $body = json_in();
+        // do something with body ...
+        render(200, json_out(["hello" => "world"]));
+    }
 
-route(method(GET), url_path("/contact-us"), function() {
-    render(200, html_out(template(__DIR__."/template/contact-us.php", [])));
+    render(406, json_out([]));
 });
 
 route(method(GET), url_path("/site.css"), function() {
