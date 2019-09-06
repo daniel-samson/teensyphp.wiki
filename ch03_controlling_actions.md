@@ -1,8 +1,23 @@
 Teensy PHP offers some basic functions to control the way your application operates.
 
-You may need to control your application based on a header such as the _Accept_ header:
+You may need to control your application based on a header such as the _User Agent_ header:
 ```php
 $header = request_header(string $header)
+```
+
+To filter based on the _Accept_ header:
+```php
+accept(string $content_type): bool
+```
+Filter by content type example:
+```php
+if (accept(JSON_CONTENT)) {
+    // handle json api client
+}
+
+if (accept(HTML_CONTENT)) {
+    // handle html client
+}
 ```
 
 To send a response to the client you can render an output:
