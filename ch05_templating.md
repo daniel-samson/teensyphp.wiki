@@ -1,4 +1,4 @@
-TeensyPHP also provides the template method to allow to use php files as templates, components, or mix-ins.
+TeensyPHP also provides the template method to render templates, components, or mix-ins. Templates are written in PHP.
 
 ```php
 template(string $path, array $variables)
