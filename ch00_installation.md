@@ -29,11 +29,11 @@ try {
 } catch (Exception $e) {
     error_log($e->getMessage());
     error_log($e->getTraceAsString());
-    render($e->getCode(), json_out(['error' => 'internal server error']));
+    render($e->getCode(), json_out(['error' => $e->getMessage()]));
 } catch (Error $e) {
     error_log($e->getMessage());
     error_log($e->getTraceAsString());
-    render($e->getCode(), json_out(['error' => 'internal server error'])));
+    render($e->getCode(), json_out(['error' => $e->getMessage()])));
 }
 ```
 
