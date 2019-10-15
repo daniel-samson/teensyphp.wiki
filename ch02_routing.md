@@ -22,6 +22,7 @@ method(CONNECT);
 method(OPTIONS);
 method(TRACE);
 ```
+or simply pass in a string value.
 
 TeensyPHP provides the _url_path_ predicate for simple urls:
 
