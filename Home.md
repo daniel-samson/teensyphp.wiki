@@ -1,6 +1,6 @@
 # Teensy PHP
 
-Welcome to the Teensy PHP documentation. Written with 50 lines of code (LLOC), Tensy PHP is minimalistic web framework for rapidly creating JSON APIs and micro services, .
+Welcome to the Teensy PHP documentation. Teesy PHP is a minimalistic web framework for rapidly creating JSON APIs and microservices. Unlike other mininal frameworks, TeensyPHP is implemented in a functional style.
 
 ### Getting Started
 
