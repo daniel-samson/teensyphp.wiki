@@ -64,13 +64,16 @@ route(method(GET), url_path("/"), function() {
     if (accept(JSON_CONTENT)) {
         // handle json api client
         render(200, json_out(["hello" => "world"]));
+        return;
     }
     
     if (accept(HTML_CONTENT)) {
         // handle html client
         render(200, html_out(template(__DIR__."/template/home.php", [])));
+        return;
     }
 
+    throw new Exception("Not Acceptable", 406);
 });
 
 route(method(POST), url_path("/echo"), function() {
@@ -78,9 +81,10 @@ route(method(POST), url_path("/echo"), function() {
         $body = json_in();
         // do something with body ...
         render(200, json_out(["hello" => "world"]));
+        return;
     }
-
-    render(406, json_out([]));
+   
+    throw new Exception("Not Acceptable", 406);
 });
 
 route(method(GET), url_path("/site.css"), function() {
