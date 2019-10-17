@@ -15,7 +15,7 @@ composer require daniel-samson/teensyphp
 ```php
 <?php
 require_once __DIR__ . '/vendor/autoload.php';
-display_errors(false);
+ini_set('display_errors', 'Off');
 error_reporting(E_ALL);
 
 try {
