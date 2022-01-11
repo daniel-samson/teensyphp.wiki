@@ -17,7 +17,7 @@ composer require daniel-samson/teensyphp
 require_once __DIR__ . '/vendor/autoload.php';
 
 router(function() {
-    // home / landing page
+    // healthcheck
     route(method(GET), url_path("/"), function () {
         render(200, json_out(['status' => 'up']));
     });
