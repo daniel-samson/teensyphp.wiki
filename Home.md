@@ -11,4 +11,6 @@ Welcome to the Teensy PHP documentation. Teesy PHP is a minimalistic web framewo
 - [Handling requests and responses](ch03_controlling_actions)
 - [Using middleware](ch04_middleware)
 - [Reusing code with templates](ch05_templating)
+- [Error Handling](ch06_error_handling)
+
 
