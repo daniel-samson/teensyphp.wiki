@@ -1,4 +1,4 @@
-TeensyPHP comes built with an error handler. Simple throw an or and error with the corresponding code eg:
+TeensyPHP comes built in with an error handler. Simple throw an exception or error with the corresponding code eg:
 
 ```php
 throw new \Error("Something went wrong", 500);
