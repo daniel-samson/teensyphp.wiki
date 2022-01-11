@@ -6,7 +6,7 @@ Welcome to the Teensy PHP documentation. Teesy PHP is a minimalistic web framewo
 
 - [Installation](ch00_installation)
 - [Configure Apache](ch01_configure_apache)
-- [Configure nginx](ch01_configure_nginx)
+- [Configure NGINX](ch01_configure_nginx)
 - [Defining routes](ch02_routing)
 - [Handling requests and responses](ch03_controlling_actions)
 - [Using middleware](ch04_middleware)
