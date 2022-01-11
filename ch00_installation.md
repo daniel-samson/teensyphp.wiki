@@ -25,7 +25,7 @@ router(function() {
     // Add your endpoints / routes here ...
 
     // route not found
-    render(404, json_out(['error' => 'not found']));
+   throw new \Error('Not Found', 404);
 });
 ```
 
