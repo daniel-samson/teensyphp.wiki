@@ -5,6 +5,7 @@ Teesy PHP is a minimalistic web framework for rapidly creating REST APIs. Unlike
 ### Getting Started
 
 - [Installation](ch00_installation)
+- [Configure Laravel Valet](ch01_configure_laravel_valet)
 - [Configure Apache](ch01_configure_apache)
 - [Configure NGINX](ch01_configure_nginx)
 - [Defining routes](ch02_routing)
