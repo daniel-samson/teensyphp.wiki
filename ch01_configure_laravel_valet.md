@@ -2,7 +2,7 @@ To configure your app to work in laravel valet, you need to call use_request_uri
 
 ```php
 router(function() {
-    use_request_url();
+    use_request_uri();
     //... add the routes here
     // route not found
     throw new \Error("Not Found", 404);
