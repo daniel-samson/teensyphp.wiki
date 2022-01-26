@@ -13,7 +13,7 @@ function authorization(): callable {
     return function() {
         if (empty(request_header('Authorization')) {
             render(403, json_out([]));
-            exit(); // prevent the pipeline from continuing
+            stop(); // prevent the pipeline from continuing
         }
         // TODO: decode the header
     };
