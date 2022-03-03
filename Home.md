@@ -1,6 +1,6 @@
 # Teensy PHP
 
-Teesy PHP is a minimalistic web framework for rapidly creating REST APIs. Unlike other minimal frameworks, TeensyPHP is implemented in a functional style.
+Teensy PHP is a minimalistic web framework for rapidly creating REST APIs.
 
 ### Getting Started
 
