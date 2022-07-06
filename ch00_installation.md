@@ -17,15 +17,12 @@ composer require daniel-samson/teensyphp
 require_once __DIR__ . '/vendor/autoload.php';
 
 router(function() {
-    // healthcheck
+    // health check
     route(method(GET), url_path("/"), function () {
         render(200, json_out(['status' => 'up']));
     });
 
     // Add your endpoints / routes here ...
-
-    // route not found
-   throw new \Error('Not Found', 404);
 });
 ```
 
