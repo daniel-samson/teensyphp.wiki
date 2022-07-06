@@ -90,7 +90,4 @@ route(method(POST), url_path("/echo"), function() {
 route(method(GET), url_path("/site.css"), function() {
     render(200, content(CSS_CONTENT, file_get_contents(__DIR__.'/assets/site.css')));
 });
-
-// route not found
-render(404, json_out([]));
 ```
