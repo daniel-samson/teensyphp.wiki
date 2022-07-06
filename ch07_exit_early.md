@@ -1,4 +1,4 @@
-Teensyphp provides the stop() method when you wish to exist early.
+TeensyPHP provides the stop() method when you wish to exist the process early.
 
 ```php
 stop(int $code = 0)
