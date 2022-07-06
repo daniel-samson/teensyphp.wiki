@@ -15,28 +15,3 @@ function Authentication() {
 ```
 
 You should stop() instead of exit(), as it will enable you to write tests, that capture the the output of controller actions.
-
-## Testing
-
-
-```php
-<?php
-
-use PHPUnit\Framework\TestCase;
-
-
-class RouterTest extends TestCase
-{
-    public function test_action()
-    {
-        router(function () {
-           route(method(GET), '/', function() {
-               json_out(['data' => 'foo']);
-           })
-        });
-        $this->expectOutputString('{"data":"foo"}');
-        $this->assertEquals(500, http_response_code());
-    }
-
-}
-```
