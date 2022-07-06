@@ -7,4 +7,4 @@ router(function() {
 });
 ```
 
-This will use the request uri to determine the route instead of using rewrite rules.
+This will use the request uri to determine the route instead of using mod-rewrite rules.
