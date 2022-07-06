@@ -6,3 +6,5 @@ router(function() {
     //... add the routes here
 });
 ```
+
+This will use the request uri to determine the route instead of using rewrite rules.
