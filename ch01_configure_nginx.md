@@ -1,3 +1,4 @@
+To configure nginx, you need to pass the url query param into your index.php:
 
 ```nginx
 location / {
