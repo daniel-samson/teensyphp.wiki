@@ -52,8 +52,6 @@ $to_date = $_GET[':to_date'];
 TeensyPHP has the concept of callable actions to handle the endpoints of your application:
 
 ```php
-// index.php
-require_once __DIR__ . '/vendor/autoloader.php';
 route(method(GET), url_path('/contact-us'), function() {
     // do something
 });
