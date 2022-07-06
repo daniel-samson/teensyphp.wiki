@@ -3,6 +3,8 @@ TeensyPHP provides a very lightweight and simple router to manage the endpoints 
 route(bool $method, bool $path, callable $action)
 ```
 
+### HTTP Verb/Method filtering
+
 TeensyPHP provides the _method_ predicate to assist you in filtering the HTTP method
 from the client request.
 
@@ -22,7 +24,8 @@ method(CONNECT);
 method(OPTIONS);
 method(TRACE);
 ```
-or simply pass in a string value.
+
+### URL filtering
 
 TeensyPHP provides the _url_path_ predicate for simple urls:
 
@@ -43,6 +46,8 @@ the parameters follow the **/:param_name** pattern, which you can access via the
 $from_date = $_GET[':from_date'];
 $to_date = $_GET[':to_date'];
 ```
+
+### Single Action Controller
 
 TeensyPHP has the concept of callable actions to handle the endpoints of your application:
 
