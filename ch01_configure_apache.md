@@ -1,5 +1,5 @@
 
-you need to add AllowOverride directive to your config
+To configure apache, you must enable mod-rewrite and add AllowOverride directive to your config
 ```apacheconfig
 <VirtualHost *:80>
         ServerAdmin webmaster@localhost
