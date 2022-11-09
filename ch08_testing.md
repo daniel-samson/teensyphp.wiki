@@ -1,4 +1,4 @@
-## Actions
+## Actions
 
 Here is an example of how to test an action:
 
