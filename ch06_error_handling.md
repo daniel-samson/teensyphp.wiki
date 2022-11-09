@@ -1,4 +1,4 @@
-The TeensyPHP `router()` function contains an error handler. Simple throw an exception or error with the corresponding code eg:
+The TeensyPHP `router()` function contains an error handler. Simply throw an exception or error with the corresponding code eg:
 
 ```php
 throw new \Error("Something went wrong", 500);
