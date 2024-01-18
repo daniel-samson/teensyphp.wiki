@@ -16,7 +16,7 @@ function authorization(): callable {
             stop(); // prevent the pipeline from continuing
         }
         // TODO: decode the header
-        header("Authorization: Bearer " . $token);
+        // header("Authorization: Bearer " . $token);
     };
 }
 ```
