@@ -12,7 +12,7 @@ accept(string $content_type): bool
 
 To send a response to the client you can render an output:
 ```php
-render(int $http_code, string $content): void
+render(int $http_code, string $content, array $headers): void
 ```
 
 To control the content type header:
