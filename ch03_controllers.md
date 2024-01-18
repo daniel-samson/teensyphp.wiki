@@ -2,7 +2,12 @@ Teensy PHP offers some basic functions to control the way your application opera
 
 You may need to control your application based on a header such as the _User Agent_ header:
 ```php
-$header = request_header(string $header)
+$header = request_header(string $header);
+```
+
+You can also set the response header:
+```php
+response_header(string $header, string $value);
 ```
 
 To filter based on the _Accept_ header:
