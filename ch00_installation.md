@@ -1,30 +1,29 @@
+## Creating a new project
+
+### Install teensyphp command line tool
+```shell
+composer global require daniel-samson/teensyphp
+```
+
 ### Create a new project
-```bash
-mkdir new-project
-cd new-project
-composer init
+
+```shell
+teensyphp new project-name
 ```
 
 
-### Get teensyphp
-```bash
-composer require daniel-samson/teensyphp
-``` 
+## Begin
 
-### Create index.php
-```php
-<?php
-require_once __DIR__ . '/vendor/autoload.php';
-
-router(function() {
-    // uncomment when using laravel valet:
-    // use_request_uri();
-    // health check
-    route(method(GET), url_path("/"), function () {
-        render(200, json_out(['status' => 'up']));
-    });
-
-    // Add your endpoints / routes here ...
-});
+```shell
+cd project-name
+cp .env.example .env
 ```
+
+### configure database
+
+Edit `.env` file
+
+
+
+
 
