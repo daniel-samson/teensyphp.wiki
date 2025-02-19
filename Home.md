@@ -13,7 +13,7 @@ Teensy PHP is a minimalistic web framework for rapidly creating REST APIs.
 - [Using middleware](ch04_middleware)
 - [Reusing code with templates](ch05_templating)
 - [Error Handling](ch06_error_handling)
-- [Exit Early](ch07_error_handling)
+- [Exit Early](ch07_exit_early)
 - [Config](ch09_config)
 - [Databases](ch10_databases)
 - [Entities](ch11_entities)
