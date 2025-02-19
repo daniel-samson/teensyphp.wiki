@@ -3,14 +3,14 @@ To configure apache, you must enable mod-rewrite and add AllowOverride directive
 ```apacheconfig
 <VirtualHost *:80>
         ServerAdmin webmaster@localhost
-        DocumentRoot /var/www/html
+        DocumentRoot /var/www/html/public
         ErrorLog ${APACHE_LOG_DIR}/local_errors.log
         CustomLog ${APACHE_LOG_DIR}/local_access.log combined
         <Directory />
                 Options FollowSymLinks
                 AllowOverride None
         </Directory>
-        <Directory /var/www/html>
+        <Directory /var/www/html/public>
                 Options Indexes FollowSymLinks MultiViews
                 AllowOverride All
                 Order allow,deny
