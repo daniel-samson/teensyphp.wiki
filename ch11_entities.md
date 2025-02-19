@@ -1,5 +1,4 @@
-## Crud
-Teensy PHP provides common database functions for all entities, with the CRUD trait. it is recommended to extend the BaseEntity class to share the database connection, ArrayAccessImplementation, Crud across all entities.
+With the Crud trait, Teensy PHP provides common database functions for all entities. it is recommended to extend the BaseEntity class to share the database connection, ArrayAccessImplementation, Crud across all entities.
 
 ```php
 use TeensyPHP\Traits\Crud;
