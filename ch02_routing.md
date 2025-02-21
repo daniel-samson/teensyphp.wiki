@@ -1,7 +1,16 @@
 TeensyPHP provides a very lightweight and simple router to manage the endpoints of your application. You can specify the endpoints using the _route_ function, which accepts two predicates and a callback function.  
+
 ```php
 route(bool $method, bool $path, callable|string $action)
 ```
+
+if you need to group your url paths together, TeensyPHP also provides the _routerGroup_ function.
+
+
+```php
+routerGroup(string $pathPrefix, callable $action)
+```
+ 
 
 ### HTTP Verb/Method filtering
 
@@ -54,6 +63,16 @@ TeensyPHP has the concept of callable actions to handle the endpoints of your ap
 ```php
 route(method(GET), url_path('/contact-us'), function() {
     // do something
+});
+```
+
+or for url `/api/info` using a routerGroup:
+
+```php
+routerGroup("/api" function() {
+  route(method(GET), url_path('/info'), function() {
+    // do something
+  });
 });
 ```
 
