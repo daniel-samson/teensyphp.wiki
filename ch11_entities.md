@@ -28,16 +28,20 @@ then you can create your entities like this:
 class User extends BaseEntity
 {
     public static string $table = 'users';
+    public int $id;
+    public string $name;
 }
 ```
 
 ### Making
 
-Making allows you to create a entity from an array of fields.
+Making allows you to create a entity from an array of fields. 
 
 ```php
 $userFromRequest = User::make($_POST);
 ```
+
+> Make sure that you add each required column in the database, as a property of the entity.
 
 ### Reading or listing
 
