@@ -12,8 +12,9 @@ class RouterTest extends TestCase
 {
     public function test_action()
     {
+        $_GET['url'] = 'baz';
         router(function () {
-           route(method(GET), '/', function() {
+           route(method(GET), '/baz', function() {
                json_out(['data' => 'foo']);
            })
         });
