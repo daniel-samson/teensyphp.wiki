@@ -6,7 +6,7 @@ Config::get('DATABASE_ENGINE', 'sqlite');
 ```
 
 
-You cqn also create a `.env` file during development.
+You can also create a `.env` file during development.
 
 ```ini
 # mysql / pgsql / sqlsrv
