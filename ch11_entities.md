@@ -10,7 +10,7 @@ class BaseEntity
 }
 ```
 
-in you entry point file, you need to set the database connection:
+in your entry point file, you need to set the database connection:
 
 ```php
 BaseEntity::$DB = Database::connect(
