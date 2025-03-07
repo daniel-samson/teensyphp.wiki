@@ -33,9 +33,9 @@ class User extends BaseEntity
 }
 ```
 
-### Making
+### Making Entities
 
-Making allows you to create a entity from an array of fields. 
+Make allows you to create a entity from an array of fields. 
 
 ```php
 $userFromRequest = User::make($_POST);
