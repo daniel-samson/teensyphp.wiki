@@ -76,4 +76,4 @@ User::delete(1);
 ```
 
 ## Array access
-Teensy PHP provides array access implementation trait for all entities. This also include the `toArray()` method.
+Teensy PHP provides array access implementation trait for all entities. This also includes the `toArray()` method.
