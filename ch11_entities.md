@@ -51,7 +51,7 @@ $users = User::findAll();
 ```
 
 
-### Creating
+### Creating a new record
 
 ```php
 $user = User::create([
@@ -60,7 +60,7 @@ $user = User::create([
 ]);
 ```
 
-### Updating
+### Updating an existing record
 
 ```php
 $user = User::update([
