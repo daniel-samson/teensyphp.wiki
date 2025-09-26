@@ -5,6 +5,11 @@
 composer global require daniel-samson/teensyphp
 ```
 
+### Update Teensyphp
+
+```shell
+composer global update
+
 ### Create a new project
 
 ```shell
