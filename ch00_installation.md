@@ -21,7 +21,7 @@ teensyphp new project-name
 
 ```shell
 cd project-name
-cp .env.example .env
+composer install
 ```
 
 ### configure database
@@ -35,6 +35,15 @@ Edit `.env` file
 composer require daniel-samson/teensyphp
 ```
 
+### Start buit in web server
+
+```shell
+composer dev
+```
+
+- open web route [http://localhost:8000](http://localhost:8000)
+- open api route [http://localhost:8000/api](http://localhost:8000/api)
+
 ### Update your entry point file
 
 If you want to use TeensyPHPs routing capability, then you should add the router to your entry point file.
@@ -47,5 +56,6 @@ router(function() {
      });
     // add your routes here
 });
+
 
 
