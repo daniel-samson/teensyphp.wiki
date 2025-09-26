@@ -24,17 +24,9 @@ cd project-name
 composer install
 ```
 
-### configure database
+### Configure database
 
 Edit `.env` file
-
-## Add to an existing project
-
-### teensyphp package
-```shell
-composer require daniel-samson/teensyphp
-```
-
 ### Start buit in web server
 
 ```shell
@@ -43,6 +35,14 @@ composer dev
 
 - open web route [http://localhost:8000](http://localhost:8000)
 - open api route [http://localhost:8000/api](http://localhost:8000/api)
+
+## Add to an existing project
+
+### teensyphp package
+```shell
+composer require daniel-samson/teensyphp
+```
+
 
 ### Update your entry point file
 
