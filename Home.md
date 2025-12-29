@@ -1,7 +1,11 @@
-# Teensy PHP
-
-Teensy PHP is a minimalistic web framework for rapidly creating REST APIs.
-
+<div align="center">
+  <a href="https://github.com/daniel-samson/teensyphp">
+    <img src="https://github.com/daniel-samson/teensyphp/blob/main/resources/teensy-php-logo.svg" alt="Logo" width="auto" height="88">
+  </a>
+  <p>
+    <strong>Teensy PHP is a micro web framework for rapidly creating REST APIs and hypermedia.</strong>
+  </p>
+</div>
 ### Getting Started
 
 - [Installation](ch00_installation)
